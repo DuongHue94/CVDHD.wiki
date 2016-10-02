@@ -29,13 +29,13 @@ Sau đó, bất cứ khi nào cần chuyển đổi tuyến đường, nội dun
 ## Router Link
 Nếu muốn điều hướng giữa các tuyến đường , ta sử dụng các **Router Link** chỉ thị.
 Các URL  có thể đến trực tiếp từ thanh địa chỉ của trình duyệt. Nhưng hầu hết, ta sẽ điều hướng như một số hành động của người dùng như bấm vào thẻ neo. Ta thêm một **RouterLink** chỉ thị cho các thẻ neo.
-Ta có thêm một **RouterLinkActive** chỉ thị cho mỗi thẻ neo để thêm hoặc loại bỏ các class CSS cho các phần tử khi liên kết **Router Link** trở thành hoạt động.  RouterLinkActive  có thể được thêm trực tiếp trên phần tử hoặc trên các phần tử cha.
+Ta có thêm một **RouterLinkActive** chỉ thị cho mỗi thẻ neo để thêm hoặc loại bỏ các class CSS cho các phần tử khi liên kết **Router Link** trở thành hoạt động.  **RouterLinkActive**  có thể được thêm trực tiếp trên phần tử hoặc trên các phần tử cha.
 
 ![](https://scontent-sit4-1.xx.fbcdn.net/v/t34.0-12/14569190_635993593246501_1217062951_n.png?oh=a380a1505cfb2b6b6d823fb5aa95b500&oe=57F42B39)
 
 ## Router State
-Sau khi kết thúc vòng đời của mỗi điều hướng thành công, router xây dựng một cây **ActivateRoute ** các đối tượng, tạo nên tình trạng hiện nay của router. Chúng ta có thể  truy cập **Router State** từ bất cứ vị trí nào của ứng dụng.
-Các **Router State** cung cấp cho ta phương pháp để đi lên và xuống cây **ActivateRoute ** từ bất cứ hướng nào để lấy thông tin ta cần từ routes parent, child.
+Sau khi kết thúc vòng đời của mỗi điều hướng thành công, router xây dựng một cây **ActivateRoute** các đối tượng, tạo nên tình trạng hiện nay của router. Chúng ta có thể  truy cập **Router State** từ bất cứ vị trí nào của ứng dụng.
+Các **Router State** cung cấp cho ta phương pháp để đi lên và xuống cây ActivateRoute từ bất cứ hướng nào để lấy thông tin ta cần từ routes parent, child.
 
 ### Link tham khảo
 https://angular.io/docs/ts/latest/guide/router.html.                             
